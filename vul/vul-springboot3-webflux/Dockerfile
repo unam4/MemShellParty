@@ -1,4 +1,4 @@
-FROM openjdk:17
+FROM eclipse-temurin:17-jdk
 WORKDIR /app
 
 COPY build/libs/vul-springboot3-webflux.jar /app/app.jar
